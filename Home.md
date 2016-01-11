@@ -16,6 +16,7 @@ If you want more you can translate th files in "/ressources/lang". Please let us
 * [Setup](Setup)
 * [Configuration](Configuration)
 * [Features](Features)
+* [Todo](Todo)
 
 ---------------------------------------------------
 ### More Informations
