@@ -7,10 +7,15 @@ For now we provide the following langages:
 * French
 * English
 
-If you want more you can translate th files in "/ressources/lang". Please let us now that we can add your translations.
+If you want more you can translate th files in "/ressources/lang". Please let us know that we can add your translations.
 
 ---------------------------------------------------
 
 * [Library & framework](Library & framework)
 * [setup](Setup)
 * [configuration](Configuration)
+
+---------------------------------------------------
+### More Informations
+
+* If you make a different design, please let me know, so i can add it to the github.
