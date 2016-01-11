@@ -2,6 +2,6 @@
 
 KBlog is a Blog CMS using laravel framework.
 
-* [setup](Setup)
+* [Library & framework](Library & framework)
 * [setup](Setup)
 * [configuration](Configuration)
