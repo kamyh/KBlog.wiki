@@ -2,3 +2,4 @@
 
 * Laravel 5
 * CKEditor
+* Bootstrap
