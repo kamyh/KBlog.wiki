@@ -4,12 +4,12 @@ KBlog is a Blog CMS using laravel framework.
 
 [Demo](http://www.deruazvincent.ch/demos/kblog/)
 
-For now we provide the following langages:
+For now we provide the following languages:
 
 * French
 * English
 
-If you want more you can translate th files in "/ressources/lang". Please let us know that we can add your translations.
+If you want more you can translate the files in "/ressources/lang". Please let us know so that we can add your translations.
 
 ---------------------------------------------------
 ### Sections
@@ -23,5 +23,5 @@ If you want more you can translate th files in "/ressources/lang". Please let us
 ---------------------------------------------------
 ### More Informations
 
-* If you make a different design, please let me know, so i can add it to the github.
-* Pay attention, some hosting don't use .env file.
+* If you make a different design, please let me know, so I can add it to the Github.
+* Pay attention, some hostings don't use .env file.
