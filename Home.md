@@ -19,3 +19,4 @@ If you want more you can translate th files in "/ressources/lang". Please let us
 ### More Informations
 
 * If you make a different design, please let me know, so i can add it to the github.
+* Pay attention, some hosting don't use .env file.
