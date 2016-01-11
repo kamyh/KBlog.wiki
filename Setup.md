@@ -14,7 +14,7 @@
 
 ### Setup on shared hosting
 
-Follow the above procedure localy and use your favorite FTP to move your blog to the finl hosting system.
+Follow the above procedure localy and use your favorite FTP to move your blog to the final hosting system.
 
 1. Move all content of "/public" to your www racine
 2. Edit the "index.php" file
