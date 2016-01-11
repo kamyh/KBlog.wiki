@@ -7,7 +7,7 @@ For now we provide the following langages:
 * French
 * English
 
-If you want more you can translate th files in "/ressources/lang". please let us now that we can add your translations.
+If you want more you can translate th files in "/ressources/lang". Please let us now that we can add your translations.
 
 ---------------------------------------------------
 
