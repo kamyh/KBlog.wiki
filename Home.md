@@ -10,6 +10,7 @@ For now we provide the following langages:
 If you want more you can translate th files in "/ressources/lang". Please let us know that we can add your translations.
 
 ---------------------------------------------------
+### Sections
 
 * [Library & framework](Library & framework)
 * [setup](Setup)
