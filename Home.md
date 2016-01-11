@@ -13,8 +13,9 @@ If you want more you can translate th files in "/ressources/lang". Please let us
 ### Sections
 
 * [Library & framework](Library & framework)
-* [setup](Setup)
-* [configuration](Configuration)
+* [Setup](Setup)
+* [Configuration](Configuration)
+* [Features](Features)
 
 ---------------------------------------------------
 ### More Informations
