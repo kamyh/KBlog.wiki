@@ -1,5 +1,7 @@
 ## Configuration
 
+### General informations
+
 You have to configure some feature to personalize your blog. To do so, go to file "/app/config/app.php" and change the following values:
 
 * 'max_post_per_page' => 5,
@@ -11,3 +13,9 @@ You have to configure some feature to personalize your blog. To do so, go to fil
 * 'twitter' => 'http://twitter.com/',
 * 'github' => 'https://github.com/kamyh',
 * 'languages' => ['fr' => 'Français', 'en' => 'English'],
+
+------------------------------
+
+### Databas access
+
+Set you crendential in the .env file or directly from "/app/config/database.php" file 
