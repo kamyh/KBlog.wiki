@@ -1,1 +1,12 @@
 ## Configuration
+
+You have to configure some feature to personalize your blog. To do so, go to file "/app/config/app.php" and change the following values:
+
+* 'max_post_per_page' => 5,
+* 'blog_title' => 'KBlog',
+* 'blog_description' => 'KBlog is a mini CMS-Blog using Laravel 5',
+* 'email' => 'paquito.quzman@example.com',
+* 'name' => 'Paquito Guzman',
+* 'linkedin' => 'http://linkedin.com/',
+* 'twitter' => 'http://twitter.com/',
+* 'github' => 'https://github.com/kamyh',
