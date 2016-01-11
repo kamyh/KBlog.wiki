@@ -35,3 +35,5 @@ and line 35
 to
 
         $app = require_once __DIR__.'/./bootstrap/app.php';
+
+To deploy your database, export it in sql from your local deploy and import it on your final hosting system.
