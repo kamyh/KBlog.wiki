@@ -18,7 +18,8 @@ Follow the above procedure localy and use your favorite FTP to move your blog to
 
 1. Move all content of "/public" to your www racine
 2. Edit the "index.php" file
-3. Modify the following lines:
+3. Edit permissions for "storage" directory to 777
+4. Modify the following lines:
 
 Line 21
 
