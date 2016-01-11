@@ -2,7 +2,7 @@
 
 ### General informations
 
-You have to configure some feature to personalize your blog. To do so, go to file "/app/config/app.php" and change the following values:
+You have to configure some features to personalize your blog. To do so, go to file "/app/config/app.php" and change the following values:
 
 * 'max_post_per_page' => 5,
 * 'blog_title' => 'KBlog',
