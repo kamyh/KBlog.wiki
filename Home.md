@@ -2,6 +2,8 @@
 
 KBlog is a Blog CMS using laravel framework.
 
+[Demo](http://www.deruazvincent.ch/demos/kblog/)
+
 For now we provide the following langages:
 
 * French
