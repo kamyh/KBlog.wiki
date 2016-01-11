@@ -11,3 +11,5 @@
 7. Deploy the database
 
         php artisan migrate --seed" //remove --seed if you donn't want the seeded db
+
+### Setup on shared hosting
