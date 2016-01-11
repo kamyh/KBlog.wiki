@@ -10,3 +10,4 @@ You have to configure some feature to personalize your blog. To do so, go to fil
 * 'linkedin' => 'http://linkedin.com/',
 * 'twitter' => 'http://twitter.com/',
 * 'github' => 'https://github.com/kamyh',
+* 'languages' => ['fr' => 'Français', 'en' => 'English'],
