@@ -2,7 +2,7 @@
 
 Features to implement in the future ;)
 
-* post preview
+* Post preview
 * Post Author
 * Account section
 * Connect with ...
