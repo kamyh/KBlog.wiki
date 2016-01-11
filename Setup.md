@@ -13,3 +13,25 @@
         php artisan migrate --seed" //remove --seed if you donn't want the seeded db
 
 ### Setup on shared hosting
+
+Follow the above procedure localy and use your favorite FTP to move your blog to the finl hosting system.
+
+1. Move all content of "/public" to your www racine
+2. Edit the "index.php" file
+3. Modify the following lines:
+
+Line 21
+
+        require __DIR__.'/../bootstrap/autoload.php';
+
+to
+
+        require __DIR__.'/./bootstrap/autoload.php';
+
+and line 35 
+
+        $app = require_once __DIR__.'/../bootstrap/app.php';
+
+to
+
+        $app = require_once __DIR__.'/./bootstrap/app.php';
