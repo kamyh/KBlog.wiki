@@ -2,7 +2,6 @@
 
 Features to implement in the future ;)
 
-* Post preview
 * Post author
 * Account section
 * Connect with ...
@@ -10,3 +9,4 @@ Features to implement in the future ;)
 Features done from Todo
 
 * Image uploader
+* Post content preview (beta)
