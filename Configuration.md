@@ -13,7 +13,9 @@ You have to configure some features to personalize your blog. To do so, go to fi
 * 'twitter' => 'http://twitter.com/',
 * 'github' => 'https://github.com/kamyh',
 * 'languages' => ['fr' => 'Français', 'en' => 'English'],
+* 'registering' => true,
 
+The 'registering' allow you to deactivate the registering process.
 ------------------------------
 
 ### Databas access
