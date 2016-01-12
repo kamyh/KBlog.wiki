@@ -6,7 +6,7 @@ KBlog is a Blog CMS using laravel framework.
 
 For now we provide the following languages:
 
-* French
+* French (to be finish)
 * English
 
 If you want more you can translate the files in "/ressources/lang". Please let us know so that we can add your translations.
