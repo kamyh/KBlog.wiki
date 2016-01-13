@@ -6,8 +6,9 @@ Features to implement in the future ;)
 * Account section
 * Connect with ...
 * Dracula theme
-* comment number on top page
-* likes number on top page
+* Comment number on top page
+* Likes number on top page
+* Notification system
 
 Features done from Todo
 
