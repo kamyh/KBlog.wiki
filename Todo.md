@@ -13,6 +13,7 @@ Features to implement in the future ;)
 * Automatic publishinf date
 * On edition, show current post illustration
 * Number of posts (footer)
+* Pages statistics
 
 Features done from Todo
 
