@@ -1,6 +1,6 @@
 ## Features
 
-1. Posts:
+1. Posts (administrator):
  * Creation;
  * Edition;
  * Deletion;
