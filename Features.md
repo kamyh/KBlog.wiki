@@ -1,1 +1,15 @@
 ## Features
+
+1. Posts:
+ * Creation;
+ * Edition;
+ * Deletion;
+ * Publication;
+ * Content preview.
+2. Images uploader.
+3. Post viewing.
+4. Post commenting system.
+5. Last 3 publications are displayed as news.
+6. Contact form.
+7. Social links.
+8. Multilanguage.
