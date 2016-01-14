@@ -9,6 +9,7 @@ Features to implement in the future ;)
 * Comment number on top page
 * Likes number on top page
 * Notification system
+* Tags
 
 Features done from Todo
 
