@@ -6,7 +6,7 @@
  * Deletion;
  * Publication;
  * Content preview.
-2. Images uploader.
+2. Images uploader (administrator).
 3. Post viewing.
 4. Post commenting system.
 5. Last 3 publications are displayed as news.
