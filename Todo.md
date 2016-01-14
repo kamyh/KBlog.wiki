@@ -11,6 +11,7 @@ Features to implement in the future ;)
 * Notification system
 * Tags
 * Automatic publishinf date
+* On edition, show current post illustration
 
 Features done from Todo
 
