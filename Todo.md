@@ -10,6 +10,7 @@ Features to implement in the future ;)
 * Likes number on top page
 * Notification system
 * Tags
+* Automatic publishinf date
 
 Features done from Todo
 
