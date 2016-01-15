@@ -12,9 +12,9 @@ Features to implement in the future ;)
 * Tags
 * On edition, show current post illustration
 * Number of posts (footer)
-* Pages statistics
 
 Features done from Todo
 
 * Image uploader
 * Post content preview (beta)
+* Pages statistics
