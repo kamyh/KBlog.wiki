@@ -14,3 +14,4 @@
 7. Social links.
 8. Multilanguage.
 9. Post can be shared on social medias by any users.
+10. Pages statistics
