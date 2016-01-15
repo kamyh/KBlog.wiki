@@ -12,6 +12,7 @@ Features to implement in the future ;)
 * Tags
 * On edition, show current post illustration
 * Number of posts (footer)
+* Admin can add a user (mdp definition send by email (Token))
 
 Features done from Todo
 
