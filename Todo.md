@@ -5,7 +5,6 @@ Features to implement in the future ;)
 * Account section
 * Connect with ...
 * Dracula theme
-* Comment number on top page
 * Likes number on top page
 * Notification system
 * Tags
