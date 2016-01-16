@@ -9,6 +9,7 @@ Features to implement in the future ;)
 * Notification system
 * Tags
 * On edition, show current post illustration
+* Newsletter
 
 Features done from Todo
 
