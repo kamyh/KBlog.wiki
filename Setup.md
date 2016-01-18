@@ -2,7 +2,9 @@
 
 1. Clone the repository
 2. Go to the projet directory
-3. Install Composer
+3. Install via Composer
+
+         composer install
 4. Generate key
 
         php artisan key.generate
