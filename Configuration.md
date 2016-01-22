@@ -17,8 +17,8 @@ You have to configure some features to personalize your blog. To do so, go to fi
 * 'registering' => true,
 
 The 'registering' allow you to deactivate the registering process.
-------------------------------
 
+------------------------------
 ### Databas access
 
 Set you crendential in the .env file or directly from "/app/config/database.php" file 
